@@ -1,7 +1,4 @@
 
-
-
-
 export interface ToDo{
     userId:number;
     id: number;
